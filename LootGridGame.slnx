@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LootGrid/LootGrid.vcxproj" Id="4fc119db-bd37-4037-a574-e67ab9aea77b" />
+</Solution>
